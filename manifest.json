@@ -9,6 +9,14 @@
     "imageUrl": "https://raw.githubusercontent.com/mcdogrp/jellyfin-plugin-playreports/main/assets/thumb.jpg",
     "versions": [
       {
+        "version": "1.0.2.0",
+        "changelog": "About tab redesigned to match Missing Content and Media Analysis: banner logo, details table (version, auto-update, last report, plays counted, tracking since) and a two-column layout",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://raw.githubusercontent.com/mcdogrp/jellyfin-plugin-playreports/main/releases/play-reports_1.0.2.0.zip",
+        "checksum": "014ab456de2630d764a3c6dec11f335b",
+        "timestamp": "2026-12-03T12:15:50Z"
+      },
+      {
         "version": "1.0.1.0",
         "changelog": "First release: top content, per-user plays, unplayed content and series in progress, playback activity log, CSV export",
         "targetAbi": "12.4.0.0",
