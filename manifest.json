@@ -1,0 +1,21 @@
+[
+  {
+    "guid": "912eaf1a-e7f5-47f2-82fb-5db3121a7e01",
+    "name": "Play Reports",
+    "description": "Play counts per movie, series, episode, artist, album, track and audiobook; per-user breakdowns and top lists; never-played content and series in progress; playback activity by day, hour, client and device.",
+    "overview": "Play-count reporting: top content, top users and never-played content",
+    "owner": "McDonaldGroup",
+    "category": "General",
+    "imageUrl": "https://raw.githubusercontent.com/mcdogrp/jellyfin-plugin-playreports/main/assets/thumb.jpg",
+    "versions": [
+      {
+        "version": "1.0.1.0",
+        "changelog": "First release: top content, per-user plays, unplayed content and series in progress, playback activity log, CSV export",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://raw.githubusercontent.com/mcdogrp/jellyfin-plugin-playreports/main/releases/play-reports_1.0.1.0.zip",
+        "checksum": "3af82cf8e80a24b3db5b34f1cccab8b3",
+        "timestamp": "2026-12-03T11:48:55Z"
+      }
+    ]
+  }
+]
